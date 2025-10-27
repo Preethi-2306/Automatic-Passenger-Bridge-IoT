@@ -1,0 +1,10 @@
+# Ignore system and build files
+.DS_Store
+Thumbs.db
+build/
+*.hex
+*.elf
+*.bak
+*.tmp
+.vscode/
+.idea/
